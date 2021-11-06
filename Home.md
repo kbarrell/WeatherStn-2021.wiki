@@ -8,5 +8,6 @@ The initial implementation had chosen hardware, gateways, device libraries etc. 
 * Replaced ABP static LoRaWAN configuration by OTAA procedures for activation of the station on TTN
 * Migrated the LoRaWAN backhaul to The Things Stack - Community Edition in advance of TTN v2 retirement
 * Update to the latest available MCCI LMIC library version
+* Migrated the code from Arduino IDE to Visual Studio Code/PlatformIO to improve maintainability
 
 
